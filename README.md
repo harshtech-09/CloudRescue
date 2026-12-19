@@ -30,7 +30,7 @@ Goals for this project:
 
 ## 3. Architecture
 
-![CloudRescue architecture]Untitled Diagram.gif)
+[CloudRescue architecture]
 
 ## 4. Network and security details
 
