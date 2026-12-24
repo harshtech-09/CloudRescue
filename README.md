@@ -87,7 +87,7 @@ Add your own console screenshots to `screenshots/`: VPC and subnets, route table
 
 ## 9. Disaster recovery runbook
 
-See [docs/disaster-recovery-runbook.md](docs/disaster-recovery-runbook.md).
+See the [disaster recovery runbook](./disaster-recovery-runbook.md).
 
 ## Tech stack
 
