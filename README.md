@@ -84,52 +84,67 @@ These are design targets based on how the AWS services behave, not measured prod
 ## 8. Screenshots
 
 ### 1. VPC and Networking
+
 ![VPC](Screenshots/01-vpc.png)
 
 ### 2. Subnets
+
 ![Subnets](Screenshots/02-subnets.png)
 
 ### 3. Route Tables
 
 **Public Route Table**
+
 ![Public Route Table](Screenshots/03-route-table-public.png)
 
 **Private App Route Table**
+
 ![Private App Route Table](Screenshots/03-route-table-private-app.png)
 
 **Private DB Route Table**
+
 ![Private DB Route Table](Screenshots/03-route-table-private-db.png)
 
 ### 4. NAT Gateway
+
 ![NAT Gateway](Screenshots/04-nat-gateway.png)
 
 ### 5. Security Groups
 
 **ALB Security Group**
+
 ![ALB Security Group](Screenshots/05-security-group-alb.png)
 
 **Application Security Group**
+
 ![Application Security Group](Screenshots/05-security-group-app.png)
 
 **Database Security Group**
+
 ![Database Security Group](Screenshots/05-security-group-db.png)
 
 ### 6. RDS Database
+
 ![RDS](Screenshots/06-rds.png)
 
 ### 7. S3 Cross-Region Replication
+
 ![S3 Replication](Screenshots/07-s3-replication.png)
 
 ### 8. AWS Backup
+
 ![AWS Backup](Screenshots/08-aws-backup.png)
 
 ### 9. Elastic Disaster Recovery
+
 ![DRS](Screenshots/09-drs.png)
 
 ### 10. CloudWatch and SNS
+
 ![CloudWatch SNS](Screenshots/10-cloudwatch-sns.png)
 
 ### 11. Disaster Recovery Drill
+
 ![DR Drill](Screenshots/11-dr-drill.png) plan, DRS source servers, CloudWatch alarm.
 
 ## 9. Disaster recovery runbook
