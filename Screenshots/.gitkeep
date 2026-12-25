@@ -2,7 +2,7 @@
 
 | Component | Screenshot |
 | :--- | :--- |
-| **VPC** | ![VPC](Screenshots/Screenshot from 2026-12-25 09-56-14.png) |
+| **VPC** | ![VPC](Screenshots/01-vpc.png) |
 | **Subnets** | ![Subnets](Screenshots/02-subnets.png) |
 | **Route Tables** | ![Route Tables](Screenshots/03-route-tables.png) |
 | **NAT Gateway** | ![NAT Gateway](Screenshots/04-nat-gateway.png) |
